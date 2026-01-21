@@ -1,0 +1,175 @@
+/* style.css */
+
+/* Reset default styles and set base font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header and navigation styles */
+header {
+    background-color: #333;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+nav li {
+    margin: 0 15px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+}
+nav a:hover,
+nav a.active {
+    text-decoration: underline;
+}
+
+/* Hero section styles */
+.hero {
+    /* Use provided image as background (filename 'background.jpg' used here as placeholder) */
+    background: url('background.jpg') no-repeat center center/cover;
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Overlay for better text readability */
+}
+.hero-text {
+    position: relative;
+    z-index: 1; /* Above overlay */
+    max-width: 90%;
+}
+.hero-text h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+.hero-text p {
+    font-size: 1.2em;
+}
+.hero-text .contact-phone {
+    margin-top: 1em;
+    font-size: 1.1em;
+}
+.hero-text .contact-phone a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* General section and heading styles */
+main {
+    padding: 20px;
+}
+section {
+    margin-bottom: 20px;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* About section */
+.about {
+    padding: 20px;
+}
+
+/* Products section */
+.products {
+    padding: 20px;
+}
+.product-list {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+.product-list li {
+    margin-bottom: 10px;
+}
+
+/* Contact section */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+.contact-form,
+.contact-map {
+    flex: 1;
+    min-width: 280px;
+    margin: 10px;
+}
+/* Style for contact form elements */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+.contact-form button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.contact-form button:hover {
+    background-color: #555;
+}
+.contact-map iframe {
+    width: 100%;
+    border: none;
+}
+.whatsapp-link {
+    text-align: center;
+    margin-top: 10px;
+}
+.whatsapp-link a {
+    color: #25D366; /* WhatsApp green color */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    /* Navigation links stack vertically on small screens */
+    nav ul {
+        flex-direction: column;
+    }
+    nav li {
+        margin: 10px 0;
+    }
+    /* Adjust hero text size */
+    .hero-text h1 {
+        font-size: 2em;
+    }
+    .hero-text p {
+        font-size: 1em;
+    }
+    /* Stack contact form and map vertically */
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
